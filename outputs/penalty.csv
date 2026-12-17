@@ -1,0 +1,10 @@
+Horizon,Schedule,Blocks outside band,Penalty % of revenue
+1 h,Persistence (power stays as now),28%,15.4
+1 h,ML forecast (Gradient Boosting),29%,14.7
+1 h,Always the average,88%,108.1
+3 h,Persistence (power stays as now),43%,35.1
+3 h,ML forecast (Gradient Boosting),43%,31.9
+3 h,Always the average,88%,108.0
+6 h,Persistence (power stays as now),52%,57.5
+6 h,ML forecast (Gradient Boosting),53%,50.4
+6 h,Always the average,88%,108.1

@@ -1,0 +1,13 @@
+Horizon,Model,MAE (% of rated),RMSE (% of rated),R2,Skill vs persistence
+1 h,Persistence (power stays as now),8.3,14.6,0.839,0.0
+1 h,Power curve at current wind,10.9,19.0,0.729,-0.32
+1 h,Ridge regression,9.0,14.1,0.851,-0.083
+1 h,Gradient Boosting,8.2,14.2,0.849,0.002
+3 h,Persistence (power stays as now),13.5,21.8,0.643,0.0
+3 h,Power curve at current wind,15.8,25.0,0.531,-0.171
+3 h,Ridge regression,14.6,20.5,0.684,-0.081
+3 h,Gradient Boosting,13.2,20.7,0.678,0.027
+6 h,Persistence (power stays as now),18.7,28.5,0.393,0.0
+6 h,Power curve at current wind,21.0,31.1,0.273,-0.121
+6 h,Ridge regression,19.7,25.8,0.502,-0.055
+6 h,Gradient Boosting,17.8,26.3,0.482,0.048
