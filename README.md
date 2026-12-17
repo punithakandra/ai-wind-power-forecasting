@@ -1,5 +1,7 @@
 # Wind Power Forecasting
 
+Demo:https://ai-wind-power-forecasting-mp7hlmuwcp6jd8abepaj7r.streamlit.app/
+
 Forecasts a wind turbine's power output, with a live dashboard and a deviation
 penalty estimate. Built as a companion to my solar forecasting project.
 
